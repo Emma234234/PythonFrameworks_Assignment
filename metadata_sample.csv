@@ -1,0 +1,6 @@
+cord_uid,title,abstract,publish_time,authors,journal
+abc123,COVID-19 and its impact on global health,This paper discusses the global impact of COVID-19 and measures taken.,2020-03-15,John Doe; Jane Smith,Global Health Journal
+def456,Vaccine development progress for SARS-CoV-2,We review the development stages of SARS-CoV-2 vaccines worldwide.,2021-05-10,Alan Turing; Grace Hopper,Vaccine Research
+ghi789,Analysis of coronavirus genome sequences,Genome analysis of coronavirus strains to understand mutation rates.,2020-07-21,Ada Lovelace; Charles Babbage,Virology Letters
+jkl012,Social distancing effects during pandemic,Study on how social distancing influenced infection spread.,2021-01-30,Linus Torvalds; Guido van Rossum,Public Health Review
+mno345,AI applications in COVID-19 diagnosis,Exploration of AI-based tools for early detection of COVID-19 cases.,2022-09-14,Geoffrey Hinton; Yann LeCun,AI in Medicine
